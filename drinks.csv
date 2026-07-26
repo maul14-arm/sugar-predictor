@@ -1,0 +1,100 @@
+name,calories,total_sugar_g,carbs_g,serving_ml,sugar_label
+Coca-Cola,140,39,39,355,tinggi
+Pepsi,150,41,41,355,tinggi
+Fanta Strawberry,160,44,44,355,tinggi
+Sprite,140,38,38,355,tinggi
+7UP,140,38,38,355,tinggi
+Mountain Dew,170,46,46,355,tinggi
+Teh Botol Sosro,166,36,41,350,tinggi
+Teh Pucuk Harum,130,32,33,350,tinggi
+Frestea Green,125,30,31,350,tinggi
+Mizone,55,13,14,500,sedang
+Pocari Sweat,75,18,18,330,sedang
+Gatorade,50,14,14,355,sedang
+100 Plus,62,15,15,325,sedang
+Milo RTD,188,22,28,200,sedang
+Good Day Cappuccino,96,24,25,200,sedang
+Nescafe Ready to Drink,80,19,20,180,sedang
+Kopi Susu Gula Aren,140,28,30,250,sedang
+ABC Sari Kacang Hijau,110,18,22,250,sedang
+Yakult,50,11,12,65,sedang
+Calpico,85,20,21,500,sedang
+Minute Maid Pulpy Orange,150,32,35,350,tinggi
+Buavita Mangga,130,29,31,250,sedang
+Floridina Orange,120,27,29,360,sedang
+Sunpride Jambu,110,25,27,250,sedang
+Jus Jeruk Kemasan,135,30,32,250,tinggi
+Indomilk Full Cream,120,12,14,200,sedang
+Ultra Milk Coklat,150,22,24,250,sedang
+Frisian Flag Susu Coklat,160,24,26,225,sedang
+Bear Brand,110,9,10,189,rendah
+Susu Dancow,140,14,18,200,sedang
+Red Bull,113,27,28,250,sedang
+Extra Joss,45,10,11,150,rendah
+Kratingdaeng,120,28,29,150,sedang
+M-150,120,27,28,150,sedang
+Hype Energy,130,30,31,250,tinggi
+Aqua Mineral,0,0,0,600,rendah
+Le Minerale,0,0,0,600,rendah
+Club Soda,0,0,0,350,rendah
+Ades,0,0,0,600,rendah
+Vit Mineral,0,0,0,550,rendah
+Teh Tarik Kemasan,130,28,30,300,sedang
+Lemon Tea Kemasan,115,26,27,330,sedang
+Ice Lemon Tea,110,25,26,350,sedang
+Teh Hijau Kemasan,35,7,8,350,rendah
+Teh Oolong Kemasan,30,6,7,330,rendah
+Kopi Hitam Tanpa Gula,5,0,1,200,rendah
+Americano Kemasan,15,1,2,250,rendah
+Kopi Susu Kemasan,110,20,22,200,sedang
+Cappuccino Kemasan,120,22,24,220,sedang
+Latte Kemasan,130,24,26,250,sedang
+Jus Apel Kemasan,120,26,28,250,sedang
+Jus Anggur Kemasan,150,34,36,250,tinggi
+Jus Tomat,65,8,10,250,rendah
+Jus Wortel,80,9,11,250,rendah
+Jus Semangka,85,18,20,300,sedang
+Coconut Water Kemasan,45,9,10,330,rendah
+Zestea,140,32,33,330,tinggi
+Pokka Milk Tea,155,35,36,300,tinggi
+Vitazone,70,16,17,500,sedang
+Isotonic H2O,55,12,13,400,rendah
+Susu Kedelai Kemasan,130,14,17,250,sedang
+Oat Milk Kemasan,120,12,16,250,sedang
+Almond Milk Kemasan,60,7,8,250,rendah
+Lassi Mango Kemasan,160,30,34,200,tinggi
+Bandrek Kemasan,95,20,22,200,sedang
+Wedang Jahe Kemasan,80,17,18,200,sedang
+Sirup Marjan (disajikan),110,27,28,200,sedang
+Soda Water,0,0,0,350,rendah
+Tonic Water,83,21,22,250,sedang
+Ginger Ale,124,32,32,355,tinggi
+Root Beer,152,40,40,355,tinggi
+Dr Pepper,150,40,40,355,tinggi
+Orange Crush,175,45,46,355,tinggi
+Grape Soda,160,43,43,355,tinggi
+Lemonade Kemasan,130,30,31,350,tinggi
+Lychee Drink,145,33,35,310,tinggi
+Mango Nectar,165,36,38,300,tinggi
+Guava Juice,130,28,30,250,sedang
+Pineapple Juice,135,25,28,250,sedang
+Cranberry Juice,140,30,33,240,tinggi
+Pomegranate Juice,160,35,37,240,tinggi
+Green Tea Zero Sugar,0,0,0,350,rendah
+Pepsi Zero,0,0,0,355,rendah
+Coca-Cola Zero,0,0,0,355,rendah
+Sprite Zero,0,0,0,355,rendah
+Fanta Zero,0,0,0,355,rendah
+Stevia Lemon Tea,10,1,2,350,rendah
+Herbal Tea Kemasan,20,3,4,330,rendah
+Kombucha Original,35,6,7,330,rendah
+Kombucha Ginger,40,8,9,330,rendah
+Infused Water Lemon,5,1,1,500,rendah
+Air Kelapa Muda Segar,45,9,10,300,rendah
+Susu Evaporasi,340,28,25,100,sedang
+Nesquik Coklat,170,26,29,235,sedang
+Ovomaltine RTD,180,24,28,250,sedang
+Horlicks RTD,160,22,26,200,sedang
+Ribena Blackcurrant,170,40,41,288,tinggi
+Sunquick Orange,160,38,39,300,tinggi
+Tropicana Twister,130,29,30,300,sedang

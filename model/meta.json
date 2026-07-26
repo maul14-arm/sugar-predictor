@@ -1,0 +1,20 @@
+{
+  "model_name": "Decision Tree",
+  "accuracy": 0.95,
+  "features": [
+    "calories",
+    "total_sugar_g",
+    "carbs_g",
+    "serving_ml",
+    "sugar_per_100ml",
+    "sugar_ratio_carbs",
+    "calorie_density"
+  ],
+  "classes": [
+    "rendah",
+    "sedang",
+    "tinggi"
+  ],
+  "n_train": 79,
+  "n_test": 20
+}
